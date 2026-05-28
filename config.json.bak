@@ -1,0 +1,25 @@
+{
+  "groups": [
+    {
+      "id": "test",
+      "listen_host": "0.0.0.0",
+      "listen_port": 7000,
+      "enabled": true,
+      "targets": [
+        {
+          "host": "192.168.1.1",
+          "port": 9100
+        },
+        {
+          "host": "192.168.1.3",
+          "port": 9100
+        }
+      ],
+      "buffer_size": 65536,
+      "connect_timeout_seconds": 5.0,
+      "write_timeout_seconds": 5.0,
+      "reconnect_delay_seconds": 2.0,
+      "max_reconnect_attempts": 0
+    }
+  ]
+}
